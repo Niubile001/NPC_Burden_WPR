@@ -1,0 +1,3 @@
+model,formula
+initial,MIR ~ RT + GDP + UHC + HDI + GGHE + CHE + physicians + SDI +      nurses + registry
+final,MIR ~ RT + GDP + UHC + HDI + physicians + nurses + registry
